@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samsung TV Fernbedienung</string>
+
+    <!-- Kopf / Scan -->
+    <string name="label_device">Gefundene Samsung TVs:</string>
+    <string name="btn_scan">Scan</string>
+    <string name="btn_send">Senden</string>
+    <string name="hint_text">Text für den TV eingeben…</string>
+
+    <!-- Status -->
+    <string name="status_no_device">Kein TV ausgewählt – bitte „Scan“ drücken.</string>
+    <string name="status_scanning">Suche Samsung TVs im WLAN (SSDP Broadcast)…</string>
+    <string name="status_scan_empty">Keine Samsung TVs gefunden. Ist der TV am WLAN angeschlossen?</string>
+    <string name="status_last_device">Letzter TV wiederhergestellt: %1$s</string>
+    <string name="status_connected_to">Verbunden mit %1$s (%2$s)</string>
+    <string name="status_send_failed">Senden fehlgeschlagen: %1$s</string>
+    <string name="status_sending_text">Sende Text als Tastendrücke: „%1$s“…</string>
+    <string name="status_text_sent">%1$d Tastendrücke gesendet + ENTER</string>
+    <string name="toast_no_tv_found">Kein TV im Netzwerk gefunden</string>
+    <string name="toast_enter_text">Bitte zuerst Text eingeben</string>
+
+    <plurals name="devices_found">
+        <item quantity="one">%d Gerät gefunden</item>
+        <item quantity="other">%d Geräte gefunden</item>
+    </plurals>
+
+    <!-- Fernbedienungs-Tasten (AA59-00741A) -->
+    <string name="key_power">⏻ Power</string>
+    <string name="key_source">Source</string>
+    <string name="d0">0</string>
+    <string name="d1">1</string>
+    <string name="d2">2</string>
+    <string name="d3">3</string>
+    <string name="d4">4</string>
+    <string name="d5">5</string>
+    <string name="d6">6</string>
+    <string name="d7">7</string>
+    <string name="d8">8</string>
+    <string name="d9">9</string>
+    <string name="key_prech">PreCh</string>
+    <string name="key_ttx">TTX/\nMix</string>
+    <string name="key_chlist">ChList</string>
+    <string name="key_chup">CH ▲</string>
+    <string name="key_chdown">CH ▼</string>
+    <string name="key_volup">VOL ▲</string>
+    <string name="key_voldown">VOL ▼</string>
+    <string name="key_mute">Mute</string>
+    <string name="key_guide">Guide</string>
+    <string name="key_info">Info</string>
+    <string name="key_menu">Menu</string>
+    <string name="key_tools">Tools</string>
+    <string name="key_media">Media.P</string>
+    <string name="key_up">▲</string>
+    <string name="key_down">▼</string>
+    <string name="key_left">◀</string>
+    <string name="key_right">▶</string>
+    <string name="key_ok">OK</string>
+    <string name="key_return">Return</string>
+    <string name="key_exit">Exit</string>
+    <string name="key_a_red">A</string>
+    <string name="key_b_green">B</string>
+    <string name="key_c_yellow">C</string>
+    <string name="key_d_blue">D</string>
+    <string name="key_emanual">E-Manual</string>
+    <string name="key_psize">P.Size</string>
+    <string name="key_adsubt">AD/Subt</string>
+    <string name="key_play">► Play</string>
+    <string name="key_pause">❚❚ Pause</string>
+    <string name="key_stop">■ Stop</string>
+    <string name="key_rew">◄◄ Rew</string>
+    <string name="key_ff">FF ►►</string>
+    <string name="key_skipback">⏮ Skip\nBack</string>
+    <string name="key_skipfwd">Skip Fwd\n⏭</string>
+</resources>

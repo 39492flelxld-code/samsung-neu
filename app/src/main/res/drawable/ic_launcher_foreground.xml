@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Fernbedienungs-Symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,30 h20 a6,6 0 0 1 6,6 v40 a6,6 0 0 1 -6,6 h-20 a6,6 0 0 1 -6,-6 v-40 a6,6 0 0 1 6,-6 z" />
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M54,22 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M48,42 h12 v4 h-12 z M48,52 h5 v5 h-5 z M55,52 h5 v5 h-5 z M48,61 h5 v5 h-5 z M55,61 h5 v5 h-5 z M48,70 h12 v4 h-12 z" />
+</vector>
