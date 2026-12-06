@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="key_red">#D32F2F</color>
+    <color name="key_green">#388E3C</color>
+    <color name="key_yellow">#F9A825</color>
+    <color name="key_blue">#1976D2</color>
+    <color name="rc_button_bg">#2E2E3A</color>
+    <color name="rc_button_text">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

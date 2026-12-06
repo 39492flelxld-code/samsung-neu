@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Exaktes Tastenlayout der Samsung Fernbedienung AA59-00741A (TV Bj. 2013).
+  Jeder Button sendet seinen Legacy-Key-Code (android:tag) über
+  MainActivity.onKeyClick() an http://[TV_IP]:55000/samsung/remote/control
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- ═══ Geräte-Auswahl & Scan ═══ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_device"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Spinner
+                android:id="@+id/spinnerDevices"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="48dp" />
+
+            <Button
+                android:id="@+id/btnScan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_scan" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp"
+            android:text="@string/status_no_device"
+            android:textSize="12sp" />
+
+        <!-- ═══ Texteingabe: Absenden-Button LINKS (Linkshänder) ═══ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSendText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_send" />
+
+            <EditText
+                android:id="@+id/editTextText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/hint_text"
+                android:imeOptions="actionDone"
+                android:inputType="text"
+                android:maxLines="1"
+                android:importantForAutofill="no" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="?android:attr/listDivider" />
+
+        <!-- ═══ Fernbedienungs-Layout AA59-00741A ═══ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnPower"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_POWEROFF"
+                android:onClick="onKeyClick"
+                android:text="@string/key_power" />
+
+            <Button
+                android:id="@+id/btnSource"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_SOURCE"
+                android:onClick="onKeyClick"
+                android:text="@string/key_source" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_1"
+                android:onClick="onKeyClick"
+                android:text="@string/d1" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_2"
+                android:onClick="onKeyClick"
+                android:text="@string/d2" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_3"
+                android:onClick="onKeyClick"
+                android:text="@string/d3" />
+
+            <Button
+                android:id="@+id/btnPreCh"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_PRECH"
+                android:onClick="onKeyClick"
+                android:text="@string/key_prech" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_0"
+                android:onClick="onKeyClick"
+                android:text="@string/d0" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_4"
+                android:onClick="onKeyClick"
+                android:text="@string/d4" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_5"
+                android:onClick="onKeyClick"
+                android:text="@string/d5" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_6"
+                android:onClick="onKeyClick"
+                android:text="@string/d6" />
+
+            <Button
+                android:id="@+id/btnTtxMix"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_MIX"
+                android:onClick="onKeyClick"
+                android:text="@string/key_ttx" />
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_7"
+                android:onClick="onKeyClick"
+                android:text="@string/d7" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_8"
+                android:onClick="onKeyClick"
+                android:text="@string/d8" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_9"
+                android:onClick="onKeyClick"
+                android:text="@string/d9" />
+
+            <Button
+                android:id="@+id/btnEmanual"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_EMANUAL"
+                android:onClick="onKeyClick"
+                android:text="@string/key_emanual" />
+
+            <Button
+                android:id="@+id/btnPsize"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_PSIZE"
+                android:onClick="onKeyClick"
+                android:text="@string/key_psize" />
+
+            <Button
+                android:id="@+id/btnAdSubt"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_AD"
+                android:onClick="onKeyClick"
+                android:text="@string/key_adsubt" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnGuide"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_GUIDE"
+                android:onClick="onKeyClick"
+                android:text="@string/key_guide" />
+
+            <Button
+                android:id="@+id/btnInfo"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_INFO"
+                android:onClick="onKeyClick"
+                android:text="@string/key_info" />
+
+            <Button
+                android:id="@+id/btnMenu"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_MENU"
+                android:onClick="onKeyClick"
+                android:text="@string/key_menu" />
+
+            <Button
+                android:id="@+id/btnTools"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_TOOLS"
+                android:onClick="onKeyClick"
+                android:text="@string/key_tools" />
+
+            <Button
+                android:id="@+id/btnMediaP"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_MEDIA"
+                android:onClick="onKeyClick"
+                android:text="@string/key_media" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <!-- Navigations-D-Pad -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3"
+                android:orientation="vertical">
+
+                <LinearLayout style="@style/RcRow">
+                    <Space style="@style/RcColSpacer" />
+                    <Button android:id="@+id/btnUp" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_UP"
+                        android:onClick="onKeyClick" android:text="@string/key_up" />
+                    <Space style="@style/RcColSpacer" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/RcRow">
+                    <Button android:id="@+id/btnLeft" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_LEFT"
+                        android:onClick="onKeyClick" android:text="@string/key_left" />
+                    <Button android:id="@+id/btnOk" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_ENTER"
+                        android:onClick="onKeyClick" android:text="@string/key_ok" />
+                    <Button android:id="@+id/btnRight" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_RIGHT"
+                        android:onClick="onKeyClick" android:text="@string/key_right" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/RcRow">
+                    <Space style="@style/RcColSpacer" />
+                    <Button android:id="@+id/btnDown" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_DOWN"
+                        android:onClick="onKeyClick" android:text="@string/key_down" />
+                    <Space style="@style/RcColSpacer" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/RcRow">
+                    <Button android:id="@+id/btnReturn" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_RETURN"
+                        android:onClick="onKeyClick" android:text="@string/key_return" />
+                    <Button android:id="@+id/btnExit" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_EXIT"
+                        android:onClick="onKeyClick" android:text="@string/key_exit" />
+                    <Button android:id="@+id/btnChList" style="@style/RcBtn"
+                        android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_margin="2dp" android:tag="KEY_CH_LIST"
+                        android:onClick="onKeyClick" android:text="@string/key_chlist" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Kanal-/Lautstärke-Spalte wie auf der Original-FB -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.4"
+                android:orientation="vertical">
+
+                <Button android:id="@+id/btnChUp" style="@style/RcBtnWide"
+                    android:tag="KEY_CHUP" android:onClick="onKeyClick"
+                    android:text="@string/key_chup" />
+
+                <Button android:id="@+id/btnVolUp" style="@style/RcBtnWide"
+                    android:tag="KEY_VOLUP" android:onClick="onKeyClick"
+                    android:text="@string/key_volup" />
+
+                <Button android:id="@+id/btnMute" style="@style/RcBtnWide"
+                    android:tag="KEY_MUTE" android:onClick="onKeyClick"
+                    android:text="@string/key_mute" />
+
+                <Button android:id="@+id/btnVolDown" style="@style/RcBtnWide"
+                    android:tag="KEY_VOLDOWN" android:onClick="onKeyClick"
+                    android:text="@string/key_voldown" />
+
+                <Button android:id="@+id/btnChDown" style="@style/RcBtnWide"
+                    android:tag="KEY_CHDOWN" android:onClick="onKeyClick"
+                    android:text="@string/key_chdown" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnColorA" style="@style/RcBtnColor"
+                android:backgroundTint="@color/key_red" android:tag="KEY_RED"
+                android:onClick="onKeyClick" android:text="@string/key_a_red" />
+            <Button android:id="@+id/btnColorB" style="@style/RcBtnColor"
+                android:backgroundTint="@color/key_green" android:tag="KEY_GREEN"
+                android:onClick="onKeyClick" android:text="@string/key_b_green" />
+            <Button android:id="@+id/btnColorC" style="@style/RcBtnColor"
+                android:backgroundTint="@color/key_yellow" android:tag="KEY_YELLOW"
+                android:onClick="onKeyClick" android:text="@string/key_c_yellow" />
+            <Button android:id="@+id/btnColorD" style="@style/RcBtnColor"
+                android:backgroundTint="@color/key_blue" android:tag="KEY_BLUE"
+                android:onClick="onKeyClick" android:text="@string/key_d_blue" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSkipBack"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_SKIPBACK"
+                android:onClick="onKeyClick"
+                android:text="@string/key_skipback" />
+
+            <Button
+                android:id="@+id/btnRewind"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_REWIND"
+                android:onClick="onKeyClick"
+                android:text="@string/key_rew" />
+
+            <Button
+                android:id="@+id/btnPlay"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_PLAY"
+                android:onClick="onKeyClick"
+                android:text="@string/key_play" />
+
+            <Button
+                android:id="@+id/btnPause"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_PAUSE"
+                android:onClick="onKeyClick"
+                android:text="@string/key_pause" />
+
+            <Button
+                android:id="@+id/btnStop"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_STOP"
+                android:onClick="onKeyClick"
+                android:text="@string/key_stop" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnFf"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_FF"
+                android:onClick="onKeyClick"
+                android:text="@string/key_ff" />
+
+            <Button
+                android:id="@+id/btnSkipFwd"
+                style="@style/RcBtn"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_margin="2dp"
+                android:tag="KEY_SKIPFWD"
+                android:onClick="onKeyClick"
+                android:text="@string/key_skipfwd" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
